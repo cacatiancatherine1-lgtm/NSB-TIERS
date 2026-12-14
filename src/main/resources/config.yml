@@ -1,0 +1,53 @@
+gamemodes:
+  crystal:
+    display: "&dCrystal PvP"
+    icon: "END_CRYSTAL"
+    kills-required: 25
+    deaths-demote: 15
+  sword:
+    display: "&bSword PvP"
+    icon: "DIAMOND_SWORD"
+    kills-required: 25
+    deaths-demote: 15
+
+tiers:
+  LT5:
+    full-name: "Low Tier 5"
+    tag: "&7[LT5]"
+    order: 1
+  LT4:
+    full-name: "Low Tier 4"
+    tag: "&7[LT4]"
+    order: 2
+  LT3:
+    full-name: "Low Tier 3"
+    tag: "&f[LT3]"
+    order: 3
+  LT2:
+    full-name: "Low Tier 2"
+    tag: "&f[LT2]"
+    order: 4
+  LT1:
+    full-name: "Low Tier 1"
+    tag: "&a[LT1]"
+    order: 5
+  HT5:
+    full-name: "High Tier 5"
+    tag: "&b[HT5]"
+    order: 6
+  HT4:
+    full-name: "High Tier 4"
+    tag: "&3[HT4]"
+    order: 7
+  HT3:
+    full-name: "High Tier 3"
+    tag: "&d[HT3]"
+    order: 8
+  HT2:
+    full-name: "High Tier 2"
+    tag: "&e[HT2]"
+    order: 9
+  HT1:
+    full-name: "High Tier 1"
+    tag: "&6&l[HT1]"
+    order: 10
