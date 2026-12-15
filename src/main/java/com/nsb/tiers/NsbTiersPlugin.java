@@ -43,6 +43,11 @@ public class NsbTiersPlugin extends JavaPlugin implements Listener, CommandExecu
             getCommand("tier").setTabCompleter(this);
         }
 
+        if (Bukkit.getPluginManager().getPlugin("PlaceholderAPI") != null) {
+            new TierPlaceholderExpansion(this).register();
+            getLogger().info("PlaceholderAPI hooked successfully.");
+        }
+
         getLogger().info("nsb-tiers enabled successfully.");
     }
 
