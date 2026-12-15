@@ -1,11 +1,19 @@
 name: nsb-tiers
-version: 1.2
+version: 1.4
 main: com.nsb.tiers.NsbTiersPlugin
 api-version: '26.3'
+softdepend: [PlaceholderAPI]
 description: Crystal PvP and Sword PvP Tier System (LT5-HT1) for Leaf 26.3.
 commands:
   tier:
-    description: View PvP tiers or promote/demote players.
-    aliases: [tiers]
-    usage: /tier [player] [promote|set] [crystal|sword] [LT5-HT1]
+    description: View PvP tiers or promote players.
+    permission: nsb.tiers.use
+    aliases: [nsbtiers, tiers]
+permissions:
+  nsb.tiers.use:
+    description: Allows viewing tiers.
+    default: true
+  nsb.tiers.admin:
+    description: Allows promoting/setting tiers.
+    default: op
     
